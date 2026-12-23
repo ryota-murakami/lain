@@ -21,7 +21,7 @@ const BARE_DOMAIN_PATTERN = /^(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}$/
 /**
  * Text segment for rendering highlighted matches.
  */
-export interface HighlightSegment {
+interface HighlightSegment {
   text: string
   matched: boolean
 }

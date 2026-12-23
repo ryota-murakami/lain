@@ -32,7 +32,7 @@ type NavigationActionId = (typeof NAVIGATION_ACTION_IDS)[number]
  */
 type NavigationTargetKind = 'view' | 'rowControl' | 'outside'
 
-export interface ViewNavigationOptions {
+interface ViewNavigationOptions {
   /** Element containing every `[data-raindrop-id]` row of the active view */
   containerRef: RefObject<HTMLElement | null>
   /** Raindrop to continue from when no row has focus (e.g. after a view switch) */

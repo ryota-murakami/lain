@@ -1,4 +1,4 @@
-import type { DragEndEvent, DragStartEvent } from '@dnd-kit/core'
+import type { DragEndEvent } from '@dnd-kit/core'
 import { act, renderHook } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 
@@ -126,11 +126,7 @@ describe('sidebar collection drag persistence', () => {
     const props = options()
     const { result } = renderHook(() => useSidebarDrag(props))
     // Act
-    act(() =>
-      result.current.handleDragStart(
-        drop('collection:200', null) as DragStartEvent,
-      ),
-    )
+    act(() => result.current.handleDragStart(drop('collection:200', null)))
     act(() =>
       result.current.handleDragOver(drop('collection:200', 'group:personal')),
     )
@@ -151,11 +147,7 @@ describe('sidebar collection drag persistence', () => {
     const props = options()
     const { result } = renderHook(() => useSidebarDrag(props))
     // Act
-    act(() =>
-      result.current.handleDragStart(
-        drop('raindrop:900', null) as DragStartEvent,
-      ),
-    )
+    act(() => result.current.handleDragStart(drop('raindrop:900', null)))
     act(() =>
       result.current.handleDragOver(drop('raindrop:900', 'collection:100')),
     )

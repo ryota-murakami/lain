@@ -32,7 +32,7 @@ export type ShortcutEditorState =
       conflictingActionId: string
     }
 
-export interface ShortcutEditorApi {
+interface ShortcutEditorApi {
   shortcuts: ShortcutMap
   editorState: ShortcutEditorState
   /** Begin waiting for a key combo for `actionId`. */

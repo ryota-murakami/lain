@@ -8,14 +8,14 @@ const SYSTEM_COLLECTION_NAMES = new Map([
 ])
 const SYSTEM_GROUP_ID = 'system'
 
-export interface DirectoryTree {
+interface DirectoryTree {
   /** Root nodes rendered by DirectoryView, with bounded nested children. */
   collections: Collection[]
   /** Loaded bookmarks, preserving API order within each collection. */
   raindropsByCollection: Record<string, Raindrop[]>
 }
 
-export interface BuildDirectoryTreeArgs {
+interface BuildDirectoryTreeArgs {
   collections: Collection[]
   raindrops: Raindrop[]
   selectedCollectionId: string

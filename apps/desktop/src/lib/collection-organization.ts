@@ -13,7 +13,7 @@ const COLLECTION_DND_ID_PREFIX = 'collection:'
 /**
  * Shape of a persisted user group for `PUT /user` updates.
  */
-export interface UserGroupPayload {
+interface UserGroupPayload {
   /** Human-readable group name */
   title: string
   /** Group visibility flag (false means visible) */
@@ -27,7 +27,7 @@ export interface UserGroupPayload {
 /**
  * Location information for a root collection in grouped data.
  */
-export interface RootCollectionLocation {
+interface RootCollectionLocation {
   /** Group ID containing the collection */
   groupId: string
   /** Collection index within the group's root collection array */

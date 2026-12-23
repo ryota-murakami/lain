@@ -35,7 +35,7 @@ export interface UploadMetadata {
   note: string
   important: boolean
 }
-export type UploadPhase =
+type UploadPhase =
   | 'queued'
   | 'uploading'
   | 'saving'

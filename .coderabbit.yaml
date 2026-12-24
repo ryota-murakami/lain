@@ -6,6 +6,8 @@
 # =============================================================================
 
 language: 'ja-JP'
+# Values this file leaves out come from the CodeRabbit organization settings.
+inheritance: true
 early_access: true
 
 tone_instructions: |

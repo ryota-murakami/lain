@@ -29,6 +29,8 @@ reviews:
 
   auto_review:
     enabled: true
+    # Review a pull request once, when it opens, not again on each push.
+    auto_incremental_review: false
     drafts: false
     ignore_title_keywords:
       - 'wip'
